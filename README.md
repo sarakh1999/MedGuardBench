@@ -1,1 +1,7 @@
 A Patient-Oriented Benchmark for Personalized Guardrail Evaluation
+
+
+Safety is personal: the same action can be safe for one person and unsafe for another, yet current guardrails judge content without considering who is affected. Using medication safety as a case study, we introduce \textit{patient-conditioned medication guarding}, which predicts a safety verdict and 17 risk categories from a patient profile and a prescription. We release \textbf{MedGuardBench}, a drug-disjoint benchmark of 5{,}001 scenarios across 87 medications. Zero-shot guardrails and LLMs make little use of the structured profile (blanking it barely changes their verdicts) and reach at most 82.3\% accuracy. We develop \textit{personalized reasoning guardrails} with three components. \textbf{Personalized Reasoning Distillation} links each risk to the patient fields that cause it. \textbf{Context Unrolling (CU)} makes the model write its own field-by-field check, reaching up to 94.0\% accuracy and reducing false positives on 9 of 12 backbones; giving it a pre-computed context instead does not help. A rule-based reward (\textbf{Guided GRPO}) raises unsafe recall and the detection of multi-step risks such as allergies, but increases false positives on some backbones. Trained models beat matched no-profile controls, and blanking or swapping the profile at test time shows that they use its content. 
+
+
+[overview.pdf](https://github.com/user-attachments/files/36144734/overview.pdf)
